@@ -1,0 +1,16 @@
+QA-(Quality assurance)
+  is a proactive, process-oriented approach that aims to prevent defects by improving developent process
+QC-( Quality control)
+  is a reactive, product- oriented approach that aims to defect and correct defects
+    QA - proactive focuses on preventing defects
+    focus- the process and system useed to create the product
+    goal - to improve the development process and prevent future error
+    timeline- occurs throughout the entire product lifecycle, before and during development
+    responsibility- involves the entire team
+    activites- process planning setting standareds, code reviews, and training
+      QC- reactive, focusing on finding and correcting defects
+        - the final prodicts
+        - to identify and fix defect in the current product
+        -primaeily occurs at the end of the development cycle, durring the testing phase
+        - usually perfromed by a dedicated qc team
+        - inspections, testing bug fixing, and user acceptance testing
