@@ -1,0 +1,9 @@
+principles of testing
+testing showes the presence of defects,not ther absence. testing can find defects
+the goal is to reduce the number of defects, achive complite bug-free software
+eaxhaustive testing is imposible tester must use risk analysis and prioritized efforts to focus on the most critical areas
+early testing save time and money. finding and fixing defects early in the devlopment lifecycle is significantly cheaper and fasterthen finding them later
+defect cluster together, suggest focussing testing efforts on those heigh-risk areas 
+the pesticide paradox if you keep running the same set of test case. they will eventually becom ineffective at finding new defet.to over come to this test update and new defferent tests must be created
+testing is contex depended.the right testing starteagy depends on context of the software being tested ecommerce site testing for a simple mobile games
+the absence of errors finding and fixing many defects does not gurantee that the software is usefull,the sysstem built was the wrong one and doesn't meet the users need, then finding no defects in irrelevant
